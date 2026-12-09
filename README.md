@@ -9,15 +9,7 @@ Tech : HTML & CSS
 
 https://drive.google.com/file/d/18UVlrKqqAC74TF0j2i6LHuiXTwXfEZcr/view?t=15
 
-### Screenshots 
 
-![frontend page](https://github.com/ChetnAditya/E-Commerce-website-/blob/main/frontend/images/Screenshot%202025-01-06%20215823.png)
-
-![sign-up page](https://github.com/ChetnAditya/E-Commerce-website-/blob/main/frontend/images/Screenshot%202025-01-06%20220048.png)
-
-![login page](https://github.com/ChetnAditya/E-Commerce-website-/blob/main/frontend/images/Screenshot%202025-01-06%20220106.png)
-
-![Screenshot_2024-12-04_000529 1](https://github.com/ChetnAditya/E-Commerce-website-/blob/main/frontend/images/Screenshot%202025-01-06%20220126.png)
 
 ### Setup
 1. Create a MySQL database named `ecommerce_db`.
@@ -68,7 +60,6 @@ The API is secured using JSON Web Tokens (JWT) handled by Auth0. To access the A
 
 
 ## Running the app
-- Clone the repository: git clone https://github.com/ChetnAditya/E-Commerce-website-.git
 - Import the project into STS:
 - Click File > Import...
 - Select Maven > Existing Maven Projects and click Next
@@ -76,5 +67,4 @@ The API is secured using JSON Web Tokens (JWT) handled by Auth0. To access the A
 - Update the values in application.properties with your MySQL database connection details.
 - Run the app: Right-click the project in the Package Explorer and click Run As > Spring Boot App.
 
-## here is the project documentation of this project:-
-[ecommercewebsitereport.pdf](https://github.com/user-attachments/files/18309585/ecommercewebsitereport.pdf)
+
